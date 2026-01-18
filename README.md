@@ -1,0 +1,21 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+cd /Users/yisen/CLionProjects/STM32/stm32_f103c8t6_usart1 && /Applications/CMake.app/Contents/bin/cmake --build --target clean --preset Debug && /Applications/CMake.app/Contents/bin/cmake --build --target all --preset Debug && st-flash --connect-under-reset write /Users/yisen/CLionProjects/STM32/stm32_f103c8t6_usart1/build/Debug/stm32_f103c8t6_usart1.bin 0x08000000
